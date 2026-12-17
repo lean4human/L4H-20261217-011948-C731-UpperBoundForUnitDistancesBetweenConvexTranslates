@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011948-C731-UpperBoundForUnitDistancesBetweenConvexTranslates",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "7c4fa8e7af9a409dd9e62282abe38ef548c347372a49dee2f26580aeb3c6a355",
+      "source": {
+        "revision": "729246c02db5aa796cf0e7ffa99d66c4c30b91d1",
+        "path": "README.md",
+        "sha256": "109af427082d55000804520c24f88237192268c52fa3f5e2b77d864ed24b7488",
+        "authors": [
+          "Paul Erdős",
+          "János Pach"
+        ],
+        "locator": "Valtr, The unit-distance problem for convex sets, printed p. 985, Theorem 1 (Erdős and Pach), citing Variations on the theme of repeated distances. Erdős Problems 956, first sentence of the commentary.",
+        "prior_credit": "Erdős and Pach proved the upper bound. Valtr announced the matching order in Theorem 2 of his 2005 report and stated the centrally symmetric case in Theorem 3."
+      },
+      "reading": {
+        "en": {
+          "statement": "Show that $h(n)=O(n^{4/3})$. That is, there are constants $K>0$ and $N\\in\\mathbb{N}$ such that for every $n\\ge N$, every admissible packing has at most $K n^{4/3}$ unit-distance pairs.",
+          "title": "Erdős–Pach upper bound on unit distances between disjoint convex translates",
+          "value": "The statement fixes a uniform bound over all compact convex sets and all packings of their translates."
+        },
+        "zh": {
+          "statement": "证明 $h(n)=O(n^{4/3})$。即存在常数 $K>0$ 和 $N\\in\\mathbb{N}$，使得对每个 $n\\ge N$，任一允许构型的单位距离对数至多为 $K n^{4/3}$。",
+          "title": "Erdős–Pach 关于不交凸集平移副本间单位距离对数的上界",
+          "value": "命题明确给出对所有紧凸集及其平移构型统一成立的上界。"
+        }
+      }
+    }
+  }
 }
